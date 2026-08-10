@@ -1,7 +1,7 @@
 # Type Madness
 | Release Date     | Category      |
 | ------------- | ------------- |
-| 23/01/26 | Web |
+| 23/01/2026 | Web |
 
 ## Original description
 ```md
